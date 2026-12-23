@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-paper-pairs",
+  "version": "0.1.0",
+  "description": "Match four decorative pattern pairs in a small keyboard-operable memory puzzle.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "paper-pairs.css",
+    "paper-pairs.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "paper-pairs"
+  }
+}
