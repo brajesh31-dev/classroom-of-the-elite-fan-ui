@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-poster-scale",
+  "version": "0.1.0",
+  "description": "Resize an abstract rectangular poster while preserving its chosen aspect ratio and calculate dimensions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "poster-scale.css",
+    "poster-scale.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "poster-scale"
+  }
+}
