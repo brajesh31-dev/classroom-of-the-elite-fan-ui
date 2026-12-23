@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-print-quantity",
+  "version": "0.1.0",
+  "description": "Calculate the sheets needed to print fictional programs, with single or double-sided layout.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "print-quantity.css",
+    "print-quantity.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "print-quantity"
+  }
+}
