@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-proofread-counter",
+  "version": "0.1.0",
+  "description": "Calculate live sample text words, characters and lines, with reset.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "proofread-counter.css",
+    "proofread-counter.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "proofread-counter"
+  }
+}
