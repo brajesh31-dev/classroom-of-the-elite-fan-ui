@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-event-reminder-notes",
+  "version": "0.1.0",
+  "description": "Add local sample event notes with due dates, show chronological order and remove notes; no external alerts.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "event-reminder-notes.css",
+    "event-reminder-notes.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "event-reminder-notes"
+  }
+}
