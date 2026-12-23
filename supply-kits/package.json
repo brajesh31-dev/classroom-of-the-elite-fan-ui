@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-supply-kits",
+  "version": "0.1.0",
+  "description": "Calculate mock shared craft-kit supplies from group count and per-kit quantities.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "supply-kits.css",
+    "supply-kits.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "supply-kits"
+  }
+}
