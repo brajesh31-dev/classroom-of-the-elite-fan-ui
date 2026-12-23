@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-expense-slips",
+  "version": "0.1.0",
+  "description": "Enter fictional expense line items and calculate their total, with removal.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "expense-slips.css",
+    "expense-slips.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "expense-slips"
+  }
+}
