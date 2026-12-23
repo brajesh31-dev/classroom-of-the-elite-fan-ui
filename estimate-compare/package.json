@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-estimate-compare",
+  "version": "0.1.0",
+  "description": "Compare two fictional event estimates by category and calculate their points difference.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "estimate-compare.css",
+    "estimate-compare.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "estimate-compare"
+  }
+}
