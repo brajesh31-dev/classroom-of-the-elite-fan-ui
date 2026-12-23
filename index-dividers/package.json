@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-index-dividers",
+  "version": "0.1.0",
+  "description": "Arrange fictional index divider names in a custom ordered list using accessible up/down buttons.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "index-dividers.css",
+    "index-dividers.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "index-dividers"
+  }
+}
