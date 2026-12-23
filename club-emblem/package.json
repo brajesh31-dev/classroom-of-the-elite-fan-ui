@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-club-emblem",
+  "version": "0.1.0",
+  "description": "Design an abstract fictional club badge by choosing geometry, accent and initials; no official logos.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "club-emblem.css",
+    "club-emblem.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "club-emblem"
+  }
+}
