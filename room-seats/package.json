@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-room-seats",
+  "version": "0.1.0",
+  "description": "Mark fictional shared study-room seats as open or occupied without recording names.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "room-seats.css",
+    "room-seats.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "room-seats"
+  }
+}
