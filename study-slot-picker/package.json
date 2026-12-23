@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-study-slot-picker",
+  "version": "0.1.0",
+  "description": "Select optional fictional study slots, detect overlaps with existing sample session and summarize valid selections.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "study-slot-picker.css",
+    "study-slot-picker.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "study-slot-picker"
+  }
+}
