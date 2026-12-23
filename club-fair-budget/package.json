@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/classroomelite-club-fair-budget",
+  "version": "0.1.0",
+  "description": "Distribute 120 fictional shared points across four illustrated club project cards. Respect project caps, make changes transparent and undo allocations.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "club-fair-budget.css",
+    "club-fair-budget.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git",
+    "directory": "club-fair-budget"
+  }
+}
