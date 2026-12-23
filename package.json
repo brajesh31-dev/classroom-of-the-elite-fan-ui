@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/classroom-of-the-elite-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original functional maroon and brass academic brochure components inspired by Classroom of the Elite IV, unofficial fan UI.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "club-fair-budget",
+    "expense-slips",
+    "equal-share",
+    "stationery-order",
+    "estimate-compare",
+    "print-quantity",
+    "ticket-reconcile",
+    "catalog-index",
+    "lecture-markers",
+    "study-slot-picker",
+    "proofread-counter",
+    "vocabulary-flips",
+    "room-seats",
+    "brochure-columns",
+    "exhibit-labels",
+    "index-dividers",
+    "timetable-overlap",
+    "event-reminder-notes",
+    "supply-kits",
+    "brass-grid",
+    "maroon-swatches",
+    "paper-pairs",
+    "club-emblem",
+    "poster-scale",
+    "program-fold"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "academic-folio",
+    "campus-planning",
+    "paper-puzzles",
+    "accessibility"
+  ]
+}
