@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "component": "ticket-reconcile",
+  "scenario": "Source-specific Ticket Reconcile native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "70 LEFT"
+    },
+    {
+      "kind": "text",
+      "selector": "#counts .card:first-child",
+      "expected": "Net issued \u00b7 30"
+    },
+    {
+      "kind": "text",
+      "selector": "#counts .card:last-child",
+      "expected": "Stock left \u00b7 70"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#stock",
+        "value": "120"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "90 LEFT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#issued",
+        "value": "40"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "85 LEFT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#returned",
+        "value": "41"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INVALID COUNTS"
+        },
+        {
+          "kind": "count",
+          "selector": "#counts .card",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#returned",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "85 LEFT"
+        },
+        {
+          "kind": "count",
+          "selector": "#counts .card",
+          "expected": 2
+        }
+      ]
+    }
+  ]
+}
