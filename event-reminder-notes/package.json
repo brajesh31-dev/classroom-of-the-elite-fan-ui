@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/classroomelite-event-reminder-notes",
   "version": "0.1.0",
+  "private": true,
   "description": "Add local sample event notes with due dates, show chronological order and remove notes; no external alerts.",
   "license": "MIT",
   "files": [
