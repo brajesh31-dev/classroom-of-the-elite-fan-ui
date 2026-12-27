@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/classroomelite-room-seats",
   "version": "0.1.0",
+  "private": true,
   "description": "Mark fictional shared study-room seats as open or occupied without recording names.",
   "license": "MIT",
   "files": [
