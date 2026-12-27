@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "component": "room-seats",
+  "scenario": "Source-specific Room Seats native DOM transitions",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#seats button",
+      "expected": 8
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "8 OPEN"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#seats button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "7 OPEN"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#seats button:first-child",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#rows",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#seats button",
+          "expected": 12
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11 OPEN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#seats button:last-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 OPEN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#rows",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "7 OPEN"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#rows",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11 OPEN"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#seats button:last-child",
+          "name": "aria-pressed",
+          "expected": "false"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 OPEN"
+        }
+      ]
+    }
+  ]
+}
