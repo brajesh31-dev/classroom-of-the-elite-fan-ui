@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "component": "club-emblem",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "club-emblem.js",
+    "style": "club-emblem.css",
+    "art": "assets/club-emblem.webp",
+    "sha256": {
+      "index.html": "0382b1a1e4ccd674754ae4338efea94fa873424984cb6d9415ad2b4c596efa77",
+      "club-emblem.js": "cdc3df10af447dba3bc906a8879058e8e28d38a145bff87f1212418c06263ac1",
+      "club-emblem.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7",
+      "assets/club-emblem.webp": "839dd1916437eb87ff391b61f6e7b9a36f806c0c17865d5937f7301b8a4c6295"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-club-emblem",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#shape",
+      "domType": "HTMLSelectElement",
+      "behavior": "input: Circle/Diamond/Square",
+      "markupAttributes": {
+        "id": "shape"
+      }
+    },
+    {
+      "selector": "#color",
+      "domType": "HTMLInputElement",
+      "behavior": "input: native RGB color",
+      "markupAttributes": {
+        "id": "color",
+        "type": "color",
+        "value": "#812d48"
+      }
+    },
+    {
+      "selector": "#initials",
+      "domType": "HTMLInputElement",
+      "behavior": "input: maxlength 3, LC",
+      "markupAttributes": {
+        "id": "initials",
+        "maxlength": "3",
+        "value": "LC"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#badge",
+      "domType": "SVGSVGElement",
+      "state": "shape element + SVG text",
+      "markupAttributes": {
+        "id": "badge",
+        "viewbox": "0 0 220 200",
+        "aria-label": "Decorative custom club badge"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "uppercase shape and initials",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Select Circle, Diamond or Square, a native color and up to three initial characters. Redraw replaces the SVG shape and a centered text node; text is uppercased and inserted through textContent.",
+  "edgeCases": "Blank initials are permitted; Unicode uppercase may grow beyond three code units, so maxlength is not a rendered-width guarantee. No official emblem validation or export."
+}
