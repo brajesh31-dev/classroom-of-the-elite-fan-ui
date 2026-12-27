@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "component": "proofread-counter",
+  "scenario": "Source-specific Proofread Counter native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#metrics .card:nth-child(1)",
+      "expected": "Words \u00b7 3"
+    },
+    {
+      "kind": "text",
+      "selector": "#metrics .card:nth-child(2)",
+      "expected": "Characters \u00b7 18"
+    },
+    {
+      "kind": "text",
+      "selector": "#metrics .card:nth-child(3)",
+      "expected": "Lines \u00b7 1"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": "Paper desk\nBrass grid"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#metrics .card:nth-child(1)",
+          "expected": "Words \u00b7 4"
+        },
+        {
+          "kind": "text",
+          "selector": "#metrics .card:nth-child(2)",
+          "expected": "Characters \u00b7 21"
+        },
+        {
+          "kind": "text",
+          "selector": "#metrics .card:nth-child(3)",
+          "expected": "Lines \u00b7 2"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#text",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#metrics .card:nth-child(1)",
+          "expected": "Words \u00b7 0"
+        },
+        {
+          "kind": "text",
+          "selector": "#metrics .card:nth-child(2)",
+          "expected": "Characters \u00b7 0"
+        },
+        {
+          "kind": "text",
+          "selector": "#metrics .card:nth-child(3)",
+          "expected": "Lines \u00b7 0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#preview",
+          "expected": "A quiet classroom."
+        }
+      ]
+    }
+  ]
+}
