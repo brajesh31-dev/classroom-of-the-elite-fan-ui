@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "component": "estimate-compare",
+  "scenario": "Two independent ranges update two native progress indicators capped at 150 and calculate absolute difference. Summary is EQUAL, A LOWER or B LOWER.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "A LOWER"
+    },
+    {
+      "kind": "text",
+      "selector": "#difference",
+      "expected": "15 point difference"
+    },
+    {
+      "kind": "count",
+      "selector": "#bars progress",
+      "expected": 2
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "90"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "B LOWER"
+        },
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "5 point difference"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "90"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "EQUAL"
+        },
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "0 point difference"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "A LOWER"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
