@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "component": "maroon-swatches",
+  "scenario": "Two native color values and one 0–100 split drive a hard-stop linear-gradient with left share from zero to split and right from split to 100. Ratio reports complementary percentages; summary uppercases both hex strings.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#ratio",
+      "expected": "50% / 50%"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "#812D48 · #F6EDDA"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#split",
+        "value": "65"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "65% / 35%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#left",
+        "value": "#123456"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "#123456 · #F6EDDA"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#split",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "0% / 100%"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#split",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "100% / 0%"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
