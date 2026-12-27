@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "component": "expense-slips",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "expense-slips.js",
+    "style": "expense-slips.css",
+    "art": "assets/expense-slips.webp",
+    "sha256": {
+      "index.html": "06c155f474c10f85aa88c58b0c5332a1e41238bc373d99c362c464663b5682b3",
+      "expense-slips.js": "ed7ee3092cfb9d4d759913cf0d566f94be093c355f111b9d094fed48d2e8ef5a",
+      "expense-slips.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7",
+      "assets/expense-slips.webp": "6b28e517ca7cfe3544fb1aeb57100f74ad45168e0f0030bba82c428affa812c6"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-expense-slips",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#item",
+      "domType": "HTMLInputElement",
+      "behavior": "click Add reads trimmed name maxlength 40",
+      "markupAttributes": {
+        "id": "item",
+        "value": "Paper",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#points",
+      "domType": "HTMLInputElement",
+      "behavior": "click Add reads integer 1–200",
+      "markupAttributes": {
+        "id": "points",
+        "type": "number",
+        "min": "1",
+        "max": "200",
+        "value": "12"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "behavior": "click: append valid record",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#slips",
+      "domType": "HTMLDivElement",
+      "behavior": "generated Remove buttons",
+      "markupAttributes": {
+        "id": "slips",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#slips",
+      "domType": "HTMLDivElement",
+      "state": "ordered rows",
+      "markupAttributes": {
+        "id": "slips",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "sum of fictional points",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add reads trimmed item and numeric value; only nonempty item and integer points 1–200 append a record. Redraw totals all records, and Remove splices selected index.",
+  "edgeCases": "Blank, fractional, negative or above-200 points silently append nothing; duplicates allowed, inputs retained. Fictional points only, not money, receipts or budget authorization."
+}
