@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "index-dividers",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "index-dividers.js",
+    "style": "index-dividers.css",
+    "art": "assets/index-dividers.webp",
+    "sha256": {
+      "index.html": "4a23b5c7e27be9582170bdf39a167dad01fd036888187376e14adf4de6b9a982",
+      "index-dividers.js": "9cfead85cc7a4e43d6e485a7d9bb368d607f72695f4b3c25798b7bbe503d6ad3",
+      "index-dividers.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7",
+      "assets/index-dividers.webp": "36c0f88fce49ac22eae67f664c04546e341dd673f1a2115cd01411347aa2297c"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-index-dividers",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#dividers",
+      "domType": "HTMLDivElement",
+      "behavior": "generated Up/Down buttons",
+      "markupAttributes": {
+        "id": "dividers",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "behavior": "click: restore initial order",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#dividers",
+      "domType": "HTMLDivElement",
+      "state": "ordered rows and disabled boundary controls",
+      "markupAttributes": {
+        "id": "dividers",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "slash-separated order",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Initial names Art, Books, Music, Language. Up/Down swaps neighboring items, boundary buttons disabled. Reset restores initial order; summary joins with slash.",
+  "edgeCases": "Moving to an edge disables the corresponding direction; focus restoration attempts that same button, which may be disabled. No drag, new entries, undo history or export."
+}
