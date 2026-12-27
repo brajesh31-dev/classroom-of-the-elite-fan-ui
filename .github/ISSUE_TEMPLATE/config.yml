@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security and private reporting
+    url: https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui/blob/main/SECURITY.md
+    about: Read responsible reporting guidance before disclosing a vulnerability.
+  - name: Support and troubleshooting
+    url: https://github.com/brajesh31-dev/classroom-of-the-elite-fan-ui/blob/main/SUPPORT.md
+    about: Check the local source and code-only candidate distinction first.
