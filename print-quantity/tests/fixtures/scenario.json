@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "component": "print-quantity",
+  "scenario": "Source-specific Print Quantity native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#sheets",
+      "expected": "60 sheets"
+    },
+    {
+      "kind": "text",
+      "selector": "#stack",
+      "expected": "3 sheets per copy \u00b7 20 copies"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#pages",
+        "value": "7"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#sheets",
+          "expected": "80 sheets"
+        },
+        {
+          "kind": "text",
+          "selector": "#stack",
+          "expected": "4 sheets per copy \u00b7 20 copies"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#duplex"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#sheets",
+          "expected": "140 sheets"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#pages",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#sheets",
+          "expected": "Check whole numbers"
+        },
+        {
+          "kind": "text",
+          "selector": "#stack",
+          "expected": "7 sheets per copy \u00b7 20 copies"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#pages",
+        "value": "7"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#sheets",
+          "expected": "140 sheets"
+        }
+      ]
+    }
+  ]
+}
