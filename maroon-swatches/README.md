@@ -36,9 +36,9 @@ Open [index.html](index.html) or serve this folder from an authorized checkout. 
 
 ## Distribution and rights
 
-Candidate 0.1.0 exact original JS/CSS only with metadata/license; no HTML, artwork, examples or generated neutral substitutes. Registry publication and availability remain unverified; public npm submission deferred. Compatible authorized markup is required.
+Verified GitHub v0.1.0 exact original JS/CSS only with metadata/license; no HTML, artwork, examples or generated neutral substitutes. GitHub Packages v0.1.0 and the named release are verified; public npm submission deferred. Compatible authorized markup is required.
 
-If the candidate is actually published and your GitHub Packages authentication/visibility permits access, install:
+With appropriate GitHub Packages authentication, install the verified edition:
 
 ```sh
 npm install @brajesh31-dev/classroomelite-maroon-swatches@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
