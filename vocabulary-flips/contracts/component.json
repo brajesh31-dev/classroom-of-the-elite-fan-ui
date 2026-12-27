@@ -1,0 +1,55 @@
+{
+  "component": "vocabulary-flips",
+  "baseline": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "package": "@brajesh31-dev/classroomelite-vocabulary-flips",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "flip": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "next": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "learn": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "card": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "flip": "click: toggle definition side",
+    "next": "click: increment modulo4; term side",
+    "learn": "click: add index to Set",
+    "reset": "click: reset index, flip, Set"
+  },
+  "runtime": "vocabulary-flips.js",
+  "illustration": "assets/vocabulary-flips.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
