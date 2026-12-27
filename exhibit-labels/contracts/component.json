@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "component": "exhibit-labels",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "exhibit-labels.js",
+    "style": "exhibit-labels.css",
+    "art": "assets/exhibit-labels.webp",
+    "sha256": {
+      "index.html": "e78833d05b2183577eebd9c6ad0d26e765f15efe64b781c1c3298434ca41b9f0",
+      "exhibit-labels.js": "e10e5e855623145f8e166bdaa07521fb1a7d17f72dd63743735c36cfdd6d3f83",
+      "exhibit-labels.css": "2f71759eef38798b316b264b34ba9fd3962aa98c5068f037de378f673d715921",
+      "assets/exhibit-labels.webp": "ab0462dde1b64bda57b30b6d4854086bef65af27759d23df04826d1651a2da14"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-exhibit-labels",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#title",
+      "domType": "HTMLInputElement",
+      "behavior": "click Add reads trimmed text, maxlength 40",
+      "markupAttributes": {
+        "id": "title",
+        "value": "Paper designs",
+        "maxlength": "40"
+      }
+    },
+    {
+      "selector": "#category",
+      "domType": "HTMLSelectElement",
+      "behavior": "click Add reads Art/Books/Music",
+      "markupAttributes": {
+        "id": "category"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "behavior": "click: create label",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#export",
+      "domType": "HTMLButtonElement",
+      "behavior": "click: download current local JSON",
+      "markupAttributes": {
+        "id": "export"
+      }
+    },
+    {
+      "selector": "#labels",
+      "domType": "HTMLDivElement",
+      "behavior": "generated Remove buttons",
+      "markupAttributes": {
+        "id": "labels",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#labels",
+      "domType": "HTMLDivElement",
+      "state": "cards in insertion order",
+      "markupAttributes": {
+        "id": "labels",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "LABELS count",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add trims title and stores {n,c} from title and category in insertion order. Remove splices the selected index. Download serializes entire current array as exhibit-labels.json via local Blob and temporary object URL.",
+  "edgeCases": "Duplicates allowed; blank title adds nothing. Export is a readable JSON array, including [] when empty, not artwork or a remote upload. Input remains as entered."
+}
