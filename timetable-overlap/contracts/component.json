@@ -1,0 +1,73 @@
+{
+  "component": "timetable-overlap",
+  "baseline": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "package": "@brajesh31-dev/classroomelite-timetable-overlap",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "a": {
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "13:00"
+      }
+    },
+    "b": {
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "14:00"
+      }
+    },
+    "c": {
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "13:45"
+      }
+    },
+    "d": {
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "15:00"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "timeline": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "result": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "a": "input: interval A start",
+    "b": "input: interval A end",
+    "c": "input: interval B start",
+    "d": "input: interval B end"
+  },
+  "runtime": "timetable-overlap.js",
+  "illustration": "assets/timetable-overlap.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
