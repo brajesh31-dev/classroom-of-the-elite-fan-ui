@@ -1,0 +1,11 @@
+# Privacy and data behavior
+
+The campus folio demonstrates fictional controls. It is not a student records service, a ranking system, a payment processor, a printer service, a calendar or a booking system. The local runtime works on synthetic inputs only. Do not enter actual student names, grades, attendance, class identifiers, schedules, financial information or credentials.
+
+The current component scripts hold ordinary local DOM values, arrays and Sets within each page. Expense Slips, Lecture Markers, Exhibit Labels and Event Reminder Notes keep their records in page memory; Room Seats stores booleans, not a person identity. Navigating a standalone window or loading a new gallery iframe starts its local model over. No persistence is promised: there is no component database, account integration or local-storage API in the reviewed source. Gallery search and selection are local DOM actions. A same-origin static host can nevertheless log normal HTTP resource requests; review the host's own policies separately.
+
+Exhibit Labels offers a user-initiated local JSON download using a Blob and object URL, containing the exact entered label and category as keys n and c. It does not send the file to a server. Treat exports as files held under the user's control: remove personal text before downloading, inspect content before sharing and delete the file yourself if unnecessary. Event Reminder Notes stores a date and note, sorted chronologically in the visible list; it does not create notifications, timer alerts, external appointments or email.
+
+Synthetic arithmetic is not a real expense or ticket ledger. The fixed shared budget does not model economic obligations or assess students. Timetable Overlap compares same-day sample times, not location or attendance. Decorative geometry is local and not a physical printing service.
+
+An embedding application may introduce analytics, remote storage or external integrations independently. Those behaviors are outside the source model, and adopters are responsible for reviewing consent, data minimization and permissions. Never attach actual personal information to a public issue, screenshot, test fixture or release. See [Security](SECURITY.md) for private reporting and [Architecture](docs/ARCHITECTURE.md) for runtime isolation.
