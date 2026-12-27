@@ -1,0 +1,45 @@
+{
+  "component": "paper-pairs",
+  "baseline": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "package": "@brajesh31-dev/classroomelite-paper-pairs",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "hide": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "pairs": {
+      "tag": "div",
+      "attributes": {
+        "class": "grid"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "hide": "click: clear temporary open indices",
+    "reset": "click: clear open and done; fixed deck restored"
+  },
+  "runtime": "paper-pairs.js",
+  "illustration": "assets/paper-pairs.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
