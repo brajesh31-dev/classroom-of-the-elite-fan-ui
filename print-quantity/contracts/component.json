@@ -1,0 +1,69 @@
+{
+  "component": "print-quantity",
+  "baseline": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "package": "@brajesh31-dev/classroomelite-print-quantity",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "pages": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "1",
+        "max": "40",
+        "value": "5"
+      }
+    },
+    "copies": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "1",
+        "max": "200",
+        "value": "20"
+      }
+    },
+    "duplex": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox",
+        "checked": null
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sheets": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "stack": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "pages": "input: validated whole pages",
+    "copies": "input: validated whole copies",
+    "duplex": "input: checked ceil per copy"
+  },
+  "runtime": "print-quantity.js",
+  "illustration": "assets/print-quantity.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
