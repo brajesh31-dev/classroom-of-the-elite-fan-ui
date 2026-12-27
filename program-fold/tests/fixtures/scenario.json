@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "component": "program-fold",
+  "scenario": "Source-specific Program Fold native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2 PANELS \u00b7 1 GUIDES"
+    },
+    {
+      "kind": "count",
+      "selector": "#fold line",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#panels",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 PANELS \u00b7 2 GUIDES"
+        },
+        {
+          "kind": "count",
+          "selector": "#fold line",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#panels",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 PANELS \u00b7 3 GUIDES"
+        },
+        {
+          "kind": "count",
+          "selector": "#fold line",
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shade",
+        "value": "#dfc3bc"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#fold rect",
+          "name": "fill",
+          "expected": "#dfc3bc"
+        },
+        {
+          "kind": "count",
+          "selector": "#fold line",
+          "expected": 3
+        }
+      ]
+    }
+  ]
+}
