@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "component": "club-fair-budget",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "club-fair-budget.js",
+    "style": "club-fair-budget.css",
+    "art": "assets/club-fair-budget.webp",
+    "sha256": {
+      "index.html": "fda2086ba7fee6fb735204823c4fd9abd9602547d0663e6786022c0efa43526c",
+      "club-fair-budget.js": "259a31d56787fe52234f663ae32ddb892c42575821cdd0ae78edeff14718e544",
+      "club-fair-budget.css": "b831d9c4915a96cacbd804afc287215b4d361f48eea3b7f59352c4316c11e0e6",
+      "assets/club-fair-budget.webp": "71e3187907139a73e2b77fc6aa48d85cc99b080be040b82c25b5af327ac0f166"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-club-fair-budget",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#amount",
+      "domType": "HTMLSelectElement",
+      "behavior": "change: selects step 10/20/30 for future clicks",
+      "markupAttributes": {
+        "id": "amount"
+      }
+    },
+    {
+      "selector": "#clubs",
+      "domType": "HTMLDivElement",
+      "behavior": "generated named allocation buttons",
+      "markupAttributes": {
+        "id": "clubs",
+        "class": "clubs"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "behavior": "click: restore previous successful allocation",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "behavior": "click: clear all local state",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#clubs",
+      "domType": "HTMLDivElement",
+      "state": "four project cards and progress",
+      "markupAttributes": {
+        "id": "clubs",
+        "class": "clubs"
+      }
+    },
+    {
+      "selector": "#receipts",
+      "domType": "HTMLDivElement",
+      "state": "append-only successful-change history until undo/reset",
+      "markupAttributes": {
+        "id": "receipts",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "allocated and left",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "success/rejection/undo",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed project allocations start at zero, with individual caps 40/50/40/50 and shared cap 120 fictional points. A successful adjustment snapshots allocations and appends a receipt; rejected changes leave history intact. Undo pops both snapshot and receipt. Reset empties all state.",
+  "edgeCases": "Removing below zero, exceeding a project cap or shared total is rejected. Reset redraws but does not clear prior status text. This is invented project arithmetic, not student scores, money, payments or endorsements."
+}
