@@ -20,7 +20,7 @@
     "plannedCodeVersion": "0.1.0",
     "sourceIsIllustrated": true,
     "codeOnlyCandidate": true,
-    "availability": "conditional, not verified v0.1.0 publication",
+    "availability": "GitHub v0.1.0 package and named release verified; public npm submission deferred",
     "version": "0.1.0"
   },
   "controls": [
