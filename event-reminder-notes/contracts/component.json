@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "component": "event-reminder-notes",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "event-reminder-notes.js",
+    "style": "event-reminder-notes.css",
+    "art": "assets/event-reminder-notes.webp",
+    "sha256": {
+      "index.html": "5cbb1e87af348414bea33d1e105533bce5e3096a081a93c7698361dbbfd91af3",
+      "event-reminder-notes.js": "82ee4b6ce0e816c735a3172e2787fa9f0748a14ddd337ae68c14c44080dd81d4",
+      "event-reminder-notes.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7",
+      "assets/event-reminder-notes.webp": "8cadcee5bf74462420a3ee73154cc9700a45b86c53dde95d5377150a5fefe6e0"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-event-reminder-notes",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#note",
+      "domType": "HTMLInputElement",
+      "behavior": "click Add reads trimmed text, maxlength 60",
+      "markupAttributes": {
+        "id": "note",
+        "maxlength": "60",
+        "value": "Print program"
+      }
+    },
+    {
+      "selector": "#date",
+      "domType": "HTMLInputElement",
+      "behavior": "click Add reads native ISO date",
+      "markupAttributes": {
+        "id": "date",
+        "type": "date",
+        "value": "2026-06-20"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "behavior": "click: append valid note",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#notes",
+      "domType": "HTMLDivElement",
+      "behavior": "generated Remove buttons",
+      "markupAttributes": {
+        "id": "notes",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#notes",
+      "domType": "HTMLDivElement",
+      "state": "sorted cards",
+      "markupAttributes": {
+        "id": "notes",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "NOTES count",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add trims note and requires nonempty native date. Stored {n,d} records are sorted by date string on every redraw; remove deletes the selected object, including among duplicate records.",
+  "edgeCases": "Same date and duplicate text are allowed; inputs remain populated after add. Blank values silently add nothing. No reminder scheduling, notifications, calendar, external alerts or persistence."
+}
