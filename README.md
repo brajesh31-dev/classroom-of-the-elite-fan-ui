@@ -371,6 +371,6 @@ This independent folio is not an official product of the anime's rights holders.
 
 ## Verified release and archive inventory
 
-The [v0.1.0 distribution inventory](docs/STAGING-INVENTORY.md) records 25 verified public GitHub package versions and named prereleases and all 75 matching release attachments. 50 scope-specific public npm archive variants are prepared offline (not submitted). 26 canonical Pages routes were generated and deployed; direct public sitemap initially timed out, with direct-route availability not established at that checkpoint.
+The [v0.1.0 distribution inventory](docs/STAGING-INVENTORY.md) records 25 verified public GitHub package versions and named prereleases and all 75 matching release attachments. 50 scope-specific public npm archive variants are prepared offline (not submitted). 26 canonical Pages routes were generated and deployed; following the final deployment, the public sitemap, all 26 canonical pages and robots.txt returned HTTP 200.
 
     npm install @brajesh31-dev/classroom-of-the-elite-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
