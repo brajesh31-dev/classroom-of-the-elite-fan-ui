@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "component": "index-dividers",
+  "scenario": "Initial names Art, Books, Music, Language. Up/Down swaps neighboring items, boundary buttons disabled. Reset restores initial order; summary joins with slash.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "Art / Books / Music / Language"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Up Books"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Books / Art / Music / Language"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Down Books"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Art / Books / Music / Language"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Down Music"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Art / Books / Language / Music"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Art / Books / Music / Language"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
