@@ -3,7 +3,7 @@
 ![Existing source-gallery folio cover](art/diary-cover.webp)
 
 > **25 functional controls · 4 chapters · no runtime dependencies**  
-> A maroon, brass and warm-paper academic folio for fictional campus club activities, arithmetic, study logistics and decorative print. Independent fan project, not endorsed or affiliated. Original software only under MIT; the existing fan-inspired imagery and anime IP are excluded from that permission and from proposed code-only archives.
+> A maroon, brass and warm-paper academic folio for fictional campus club activities, arithmetic, study logistics and decorative print. Independent fan project, not endorsed or affiliated. Original software only under MIT; the existing fan-inspired imagery and anime IP are excluded from that permission and from the verified code-only archives.
 
 ## Contents
 
@@ -29,35 +29,35 @@ The folio is deliberately fictional: no real student records, surveillance, hier
 
 ## Component directory
 
-The gallery has seven Points & budget, seven Study & library, six Campus print and five Decorative design controls. The package column describes verified offline candidates, **not registry availability**. Each eligible component's candidate identity uses the scope and name in the source manifest; the umbrella is separately proposed and does not contain held code.
+The gallery has seven Points & budget, seven Study & library, six Campus print and five Decorative design controls. The package column records individually verified public GitHub package versions. Public npm submission is deferred. Each eligible component's published GitHub identity uses the scope and name in the source manifest; the verified umbrella does not contain held code.
 
-| Chapter | Control | Local model | Proposed code-only status |
+| Chapter | Control | Local model | Verified GitHub code-only status |
 |---|---|---|---|
 | Points & budget | [Club Fair Budget](club-fair-budget/) | Distribute 120 fictional shared points across four illustrated club project cards. Respect project caps, make changes transparent and undo allocations. | Source-only: artwork and names |
-| Points & budget | [Expense Slips](expense-slips/) | Enter fictional expense line items and calculate their total, with removal. | @brajesh31-dev/classroomelite-expense-slips@0.1.0 candidate |
-| Points & budget | [Equal Share](equal-share/) | Divide invented club points equally among project groups and show whole-point remainder. | @brajesh31-dev/classroomelite-equal-share@0.1.0 candidate |
-| Points & budget | [Stationery Order](stationery-order/) | Set sample order quantities for three stationery items and compute an invented points subtotal. | @brajesh31-dev/classroomelite-stationery-order@0.1.0 candidate |
-| Points & budget | [Estimate Compare](estimate-compare/) | Compare two fictional event estimates by category and calculate their points difference. | @brajesh31-dev/classroomelite-estimate-compare@0.1.0 candidate |
-| Points & budget | [Print Quantity](print-quantity/) | Calculate the sheets needed to print fictional programs, with single or double-sided layout. | @brajesh31-dev/classroomelite-print-quantity@0.1.0 candidate |
-| Points & budget | [Ticket Reconcile](ticket-reconcile/) | Reconcile a sample club fair ticket inventory: issued, returned and remaining counts. | @brajesh31-dev/classroomelite-ticket-reconcile@0.1.0 candidate |
-| Study & library | [Catalog Index](catalog-index/) | Search sample books by title or author and sort by catalog code. | @brajesh31-dev/classroomelite-catalog-index@0.1.0 candidate |
-| Study & library | [Lecture Markers](lecture-markers/) | Tag sample lecture notes by topic and toggle completed markers. | @brajesh31-dev/classroomelite-lecture-markers@0.1.0 candidate |
-| Study & library | [Study Slot Picker](study-slot-picker/) | Select optional fictional study slots, detect overlaps with existing sample session and summarize valid selections. | @brajesh31-dev/classroomelite-study-slot-picker@0.1.0 candidate |
-| Study & library | [Proofread Counter](proofread-counter/) | Calculate live sample text words, characters and lines, with reset. | @brajesh31-dev/classroomelite-proofread-counter@0.1.0 candidate |
-| Study & library | [Vocabulary Flips](vocabulary-flips/) | Review fictional stationery vocabulary, flip a card to reveal a definition and mark learned terms. | @brajesh31-dev/classroomelite-vocabulary-flips@0.1.0 candidate |
-| Study & library | [Room Seats](room-seats/) | Mark fictional shared study-room seats as open or occupied without recording names. | @brajesh31-dev/classroomelite-room-seats@0.1.0 candidate |
-| Study & library | [Brochure Columns](brochure-columns/) | Adjust a mock club brochure column count and gutter; visualize actual CSS print layout. | @brajesh31-dev/classroomelite-brochure-columns@0.1.0 candidate |
-| Campus print | [Exhibit Labels](exhibit-labels/) | Create local fictional exhibit labels with category and text, then export the list as JSON. | @brajesh31-dev/classroomelite-exhibit-labels@0.1.0 candidate |
-| Campus print | [Index Dividers](index-dividers/) | Arrange fictional index divider names in a custom ordered list using accessible up/down buttons. | @brajesh31-dev/classroomelite-index-dividers@0.1.0 candidate |
-| Campus print | [Timetable Overlap](timetable-overlap/) | Compare two sample classroom timetable windows and display occupied overlap. | @brajesh31-dev/classroomelite-timetable-overlap@0.1.0 candidate |
-| Campus print | [Event Reminder Notes](event-reminder-notes/) | Add local sample event notes with due dates, show chronological order and remove notes; no external alerts. | @brajesh31-dev/classroomelite-event-reminder-notes@0.1.0 candidate |
-| Campus print | [Supply Kits](supply-kits/) | Calculate mock shared craft-kit supplies from group count and per-kit quantities. | @brajesh31-dev/classroomelite-supply-kits@0.1.0 candidate |
-| Campus print | [Brass Grid](brass-grid/) | Create a decorative line design by adjusting horizontal and vertical grid density. | @brajesh31-dev/classroomelite-brass-grid@0.1.0 candidate |
-| Decorative design | [Maroon Swatches](maroon-swatches/) | Compare two decorative ink swatches and adjust their relative split proportion. | @brajesh31-dev/classroomelite-maroon-swatches@0.1.0 candidate |
-| Decorative design | [Paper Pairs](paper-pairs/) | Match four decorative pattern pairs in a small keyboard-operable memory puzzle. | @brajesh31-dev/classroomelite-paper-pairs@0.1.0 candidate |
-| Decorative design | [Club Emblem](club-emblem/) | Design an abstract fictional club badge by choosing geometry, accent and initials; no official logos. | @brajesh31-dev/classroomelite-club-emblem@0.1.0 candidate |
-| Decorative design | [Poster Scale](poster-scale/) | Resize an abstract rectangular poster while preserving its chosen aspect ratio and calculate dimensions. | @brajesh31-dev/classroomelite-poster-scale@0.1.0 candidate |
-| Decorative design | [Program Fold](program-fold/) | Preview decorative fold guides for two, three or four panels. | @brajesh31-dev/classroomelite-program-fold@0.1.0 candidate |
+| Points & budget | [Expense Slips](expense-slips/) | Enter fictional expense line items and calculate their total, with removal. | @brajesh31-dev/classroomelite-expense-slips@0.1.0 (GitHub verified) |
+| Points & budget | [Equal Share](equal-share/) | Divide invented club points equally among project groups and show whole-point remainder. | @brajesh31-dev/classroomelite-equal-share@0.1.0 (GitHub verified) |
+| Points & budget | [Stationery Order](stationery-order/) | Set sample order quantities for three stationery items and compute an invented points subtotal. | @brajesh31-dev/classroomelite-stationery-order@0.1.0 (GitHub verified) |
+| Points & budget | [Estimate Compare](estimate-compare/) | Compare two fictional event estimates by category and calculate their points difference. | @brajesh31-dev/classroomelite-estimate-compare@0.1.0 (GitHub verified) |
+| Points & budget | [Print Quantity](print-quantity/) | Calculate the sheets needed to print fictional programs, with single or double-sided layout. | @brajesh31-dev/classroomelite-print-quantity@0.1.0 (GitHub verified) |
+| Points & budget | [Ticket Reconcile](ticket-reconcile/) | Reconcile a sample club fair ticket inventory: issued, returned and remaining counts. | @brajesh31-dev/classroomelite-ticket-reconcile@0.1.0 (GitHub verified) |
+| Study & library | [Catalog Index](catalog-index/) | Search sample books by title or author and sort by catalog code. | @brajesh31-dev/classroomelite-catalog-index@0.1.0 (GitHub verified) |
+| Study & library | [Lecture Markers](lecture-markers/) | Tag sample lecture notes by topic and toggle completed markers. | @brajesh31-dev/classroomelite-lecture-markers@0.1.0 (GitHub verified) |
+| Study & library | [Study Slot Picker](study-slot-picker/) | Select optional fictional study slots, detect overlaps with existing sample session and summarize valid selections. | @brajesh31-dev/classroomelite-study-slot-picker@0.1.0 (GitHub verified) |
+| Study & library | [Proofread Counter](proofread-counter/) | Calculate live sample text words, characters and lines, with reset. | @brajesh31-dev/classroomelite-proofread-counter@0.1.0 (GitHub verified) |
+| Study & library | [Vocabulary Flips](vocabulary-flips/) | Review fictional stationery vocabulary, flip a card to reveal a definition and mark learned terms. | @brajesh31-dev/classroomelite-vocabulary-flips@0.1.0 (GitHub verified) |
+| Study & library | [Room Seats](room-seats/) | Mark fictional shared study-room seats as open or occupied without recording names. | @brajesh31-dev/classroomelite-room-seats@0.1.0 (GitHub verified) |
+| Study & library | [Brochure Columns](brochure-columns/) | Adjust a mock club brochure column count and gutter; visualize actual CSS print layout. | @brajesh31-dev/classroomelite-brochure-columns@0.1.0 (GitHub verified) |
+| Campus print | [Exhibit Labels](exhibit-labels/) | Create local fictional exhibit labels with category and text, then export the list as JSON. | @brajesh31-dev/classroomelite-exhibit-labels@0.1.0 (GitHub verified) |
+| Campus print | [Index Dividers](index-dividers/) | Arrange fictional index divider names in a custom ordered list using accessible up/down buttons. | @brajesh31-dev/classroomelite-index-dividers@0.1.0 (GitHub verified) |
+| Campus print | [Timetable Overlap](timetable-overlap/) | Compare two sample classroom timetable windows and display occupied overlap. | @brajesh31-dev/classroomelite-timetable-overlap@0.1.0 (GitHub verified) |
+| Campus print | [Event Reminder Notes](event-reminder-notes/) | Add local sample event notes with due dates, show chronological order and remove notes; no external alerts. | @brajesh31-dev/classroomelite-event-reminder-notes@0.1.0 (GitHub verified) |
+| Campus print | [Supply Kits](supply-kits/) | Calculate mock shared craft-kit supplies from group count and per-kit quantities. | @brajesh31-dev/classroomelite-supply-kits@0.1.0 (GitHub verified) |
+| Campus print | [Brass Grid](brass-grid/) | Create a decorative line design by adjusting horizontal and vertical grid density. | @brajesh31-dev/classroomelite-brass-grid@0.1.0 (GitHub verified) |
+| Decorative design | [Maroon Swatches](maroon-swatches/) | Compare two decorative ink swatches and adjust their relative split proportion. | @brajesh31-dev/classroomelite-maroon-swatches@0.1.0 (GitHub verified) |
+| Decorative design | [Paper Pairs](paper-pairs/) | Match four decorative pattern pairs in a small keyboard-operable memory puzzle. | @brajesh31-dev/classroomelite-paper-pairs@0.1.0 (GitHub verified) |
+| Decorative design | [Club Emblem](club-emblem/) | Design an abstract fictional club badge by choosing geometry, accent and initials; no official logos. | @brajesh31-dev/classroomelite-club-emblem@0.1.0 (GitHub verified) |
+| Decorative design | [Poster Scale](poster-scale/) | Resize an abstract rectangular poster while preserving its chosen aspect ratio and calculate dimensions. | @brajesh31-dev/classroomelite-poster-scale@0.1.0 (GitHub verified) |
+| Decorative design | [Program Fold](program-fold/) | Preview decorative fold guides for two, three or four panels. | @brajesh31-dev/classroomelite-program-fold@0.1.0 (GitHub verified) |
 
 ## Worked control recipes
 
@@ -338,7 +338,7 @@ The scripts are immediately invoked functions, not framework components, importe
 
 The existing source manifests historically list full demo pages, art folders, JavaScript and CSS. The existing local archive script checks that historical illustrated archive shape. That is neither clearance to redistribute fan art nor evidence of registry availability.
 
-A separate proposed v0.1.0 strict code-only distribution includes up to 24 audited generic JS/CSS controls and one umbrella. Club Fair Budget is source-only: its CSS directly references the portrait atlas and its JavaScript includes franchise names. No artwork, HTML, fan names or project branding strings beyond approved package identity and necessary attribution, example pages or generated substitute art are included in candidate payloads. Existing candidate paths must be verified against exact source bytes and an allowlist before any publication is considered.
+The verified separate v0.1.0 strict code-only distribution includes 24 audited generic JS/CSS controls and one umbrella. Club Fair Budget is source-only: its CSS directly references the portrait atlas and its JavaScript includes franchise names. No artwork, HTML, fan names or project branding strings beyond approved package identity and necessary attribution, example pages or generated substitute art are included in the verified GitHub payloads. All reviewed runtime paths passed exact-source allowlist and independent installation checks.
 
 GitHub Packages and named release artifacts are separate verification targets; public npm staging is deferred. An archive built and installed locally does not mean it is staged or downloadable from a registry. The personal and organization npm identities and GitHub organization identity are distinct destinations. See [Release](docs/RELEASE.md) for gates and [Package boundary](docs/PACKAGES.md) for payload rules.
 
@@ -368,3 +368,9 @@ The old [source archive script](tools/verify-pack.sh) tests illustrated source m
 - [Change log](CHANGELOG.md): verified milestones only.
 
 This independent folio is not an official product of the anime's rights holders. Original source-gallery illustrations are retained for the source project; MIT is not a blanket artwork license.
+
+## Verified release and archive inventory
+
+The [v0.1.0 distribution inventory](docs/STAGING-INVENTORY.md) records 25 verified public GitHub package versions and named prereleases and all 75 matching release attachments. 50 scope-specific public npm archive variants are prepared offline (not submitted). 26 canonical Pages routes were generated and deployed; direct public sitemap initially timed out, with direct-route availability not established at that checkpoint.
+
+    npm install @brajesh31-dev/classroom-of-the-elite-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
