@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "component": "stationery-order",
+  "scenario": "Source-specific Stationery Order native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#total",
+      "expected": "34 fictional points"
+    },
+    {
+      "kind": "count",
+      "selector": "#order .card",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "42 fictional points"
+        },
+        {
+          "kind": "text",
+          "selector": "#order .card:first-child",
+          "expected": "Notebook \u00d7 3 = 24"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "36 fictional points"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "21"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "Choose quantities 0\u201320"
+        },
+        {
+          "kind": "text",
+          "selector": "#order .card:last-child",
+          "expected": "Card \u00d7 4 = 12"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#total",
+          "expected": "36 fictional points"
+        }
+      ]
+    }
+  ]
+}
