@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "component": "lecture-markers",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "lecture-markers.js",
+    "style": "lecture-markers.css",
+    "art": "assets/lecture-markers.webp",
+    "sha256": {
+      "index.html": "5cc1e7b6f68ec9b15aeccf4fa85883500e86abdec8f845c33ebcd890e853cf93",
+      "lecture-markers.js": "d3fa81fbbce4dc3863fc42cd6f44da933fe7b875375db9d2fe26f0f299f9c71f",
+      "lecture-markers.css": "94b1b63b62bc9b4621d5f9cf890429ad2b6766140166c7f7c9e1fe11377cc386",
+      "assets/lecture-markers.webp": "262125242ef475f708944e9675d9c4c6c71873d84b175fd620e7f623778b38d1"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-lecture-markers",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#note",
+      "domType": "HTMLInputElement",
+      "behavior": "click Add reads trimmed text maxlength 60",
+      "markupAttributes": {
+        "id": "note",
+        "value": "Paper composition",
+        "maxlength": "60"
+      }
+    },
+    {
+      "selector": "#topic",
+      "domType": "HTMLSelectElement",
+      "behavior": "click Add reads Art/Literature/Math",
+      "markupAttributes": {
+        "id": "topic"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "behavior": "click: append incomplete note",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#view",
+      "domType": "HTMLSelectElement",
+      "behavior": "change: All or selected topic",
+      "markupAttributes": {
+        "id": "view"
+      }
+    },
+    {
+      "selector": "#notes",
+      "domType": "HTMLDivElement",
+      "behavior": "generated Complete/Reopen buttons",
+      "markupAttributes": {
+        "id": "notes",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#notes",
+      "domType": "HTMLDivElement",
+      "state": "filtered cards",
+      "markupAttributes": {
+        "id": "notes",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "done/visible COMPLETE",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Add trims note, stores topic and done=false. View filters All or topic; generated Complete/Reopen buttons toggle that record. Summary completed/visible counts is relative to current filter.",
+  "edgeCases": "Duplicate titles allowed, blank text silently ignored. No delete, calendar, assessment or storage. Adding while another topic is filtered may yield no visible row."
+}
