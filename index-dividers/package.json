@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/classroomelite-index-dividers",
   "version": "0.1.0",
+  "private": true,
   "description": "Arrange fictional index divider names in a custom ordered list using accessible up/down buttons.",
   "license": "MIT",
   "files": [
