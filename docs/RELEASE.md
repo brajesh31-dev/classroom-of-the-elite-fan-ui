@@ -1,6 +1,6 @@
 # Release and publication runbook
 
-Candidate v0.1.0 is a separate code-only preparation, not a claim of existing registry availability. The source repository is an unofficial illustrated gallery. Preserve historical source manifests and any verified release history; do not silently rewrite a published artifact.
+Verified v0.1.0 is a separate original-code-only GitHub package and named prerelease edition. Public npm submission remains deferred. The source repository is an unofficial illustrated gallery. Preserve historical source manifests and any verified release history; do not silently rewrite a published artifact.
 
 ## Before preparation
 
@@ -22,3 +22,7 @@ Public npm staging is deferred. No npm registry upload, publish attempt or bypas
 ## After an authorized release
 
 Record exact verified package/release URLs, digest, version and commit in CHANGELOG, identify held source-only chapters and any unverified routes. For failures, retain logs and artifacts, stop the affected publication attempt, and fix independently verified issues without rerouting around security or permission gates. Rebuild from the corrected commit and verify again; do not replace an already published archive under the same version. See [Security](../SECURITY.md) and [Package boundary](PACKAGES.md).
+
+## Completed v0.1.0 publication record
+
+25 public GitHub package versions and named prereleases, and all 75 exact attachments, verified against source commit `4018dc1ce4e3f5434bbe28a098e5c0641ea1b4b8`. See the [verified inventory](STAGING-INVENTORY.md).
