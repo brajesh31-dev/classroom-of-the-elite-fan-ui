@@ -1,0 +1,74 @@
+{
+  "component": "program-fold",
+  "baseline": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "package": "@brajesh31-dev/classroomelite-program-fold",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "panels": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        }
+      ]
+    },
+    "shade": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#fff9eb",
+          "label": "Cream"
+        },
+        {
+          "value": "#dfc3bc",
+          "label": "Rose"
+        },
+        {
+          "value": "#ead8a7",
+          "label": "Brass"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "fold": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 240 180",
+        "aria-label": "Decorative program folding guides"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "panels": "change: select 2,3,4",
+    "shade": "change: select allowed decorative fill"
+  },
+  "runtime": "program-fold.js",
+  "illustration": "assets/program-fold.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
