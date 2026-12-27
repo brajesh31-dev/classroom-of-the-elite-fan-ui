@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "component": "study-slot-picker",
+  "scenario": "Source-specific Study Slot Picker native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 SELECTED"
+    },
+    {
+      "kind": "count",
+      "selector": "#slots button",
+      "expected": 4
+    },
+    {
+      "kind": "disabled",
+      "selector": "#slots button:nth-child(2)",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#slots button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SELECTED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#slots button:first-child",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#slots button:nth-child(4)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SELECTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#slots button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 SELECTED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#slots button:nth-child(3)",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SELECTED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#slots button:nth-child(2)",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
