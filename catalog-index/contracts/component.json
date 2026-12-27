@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "catalog-index",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "catalog-index.js",
+    "style": "catalog-index.css",
+    "art": "assets/catalog-index.webp",
+    "sha256": {
+      "index.html": "b17c05bcbe6106ddb5775c374aeaa863929c740e1a8cc9aec780ba3bdcdb9725",
+      "catalog-index.js": "c54d003e8c78a1b895bc9ef036ef4e14f4590a6d6de1ca6de5d5a5f2f9120d54",
+      "catalog-index.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7",
+      "assets/catalog-index.webp": "ded28b8887fa696c5d6e61371c4326224186fefa3dca0e221c3e2e497a6d9a55"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-catalog-index",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#query",
+      "domType": "HTMLInputElement",
+      "behavior": "input: untrimmed search text",
+      "markupAttributes": {
+        "id": "query",
+        "type": "search"
+      }
+    },
+    {
+      "selector": "#sort",
+      "domType": "HTMLSelectElement",
+      "behavior": "input: Title or Code",
+      "markupAttributes": {
+        "id": "sort"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#catalog",
+      "domType": "HTMLDivElement",
+      "state": "ordered matching cards",
+      "markupAttributes": {
+        "id": "catalog",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "BOOKS count",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Filters four fixed title/author/code tuples by case-insensitive substring of their joined fields, then sorts by title or code using localeCompare. Each match becomes one card.",
+  "edgeCases": "Search is not trimmed; whitespace can match literal spaces or yield zero. Code search works even though introductory text mentions title/author. No records can be created or edited."
+}
