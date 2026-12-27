@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "component": "brass-grid",
+  "scenario": "Each range provides an integer grid density; draw replaces the SVG with a 240 × 180 backing rectangle plus columns+1 vertical and rows+1 horizontal lines. The summary is the product, not the number of SVG lines.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "12 CELLS"
+    },
+    {
+      "kind": "count",
+      "selector": "#grid line",
+      "expected": 9
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#cols",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "18 CELLS"
+        },
+        {
+          "kind": "count",
+          "selector": "#grid line",
+          "expected": 11
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rows",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "30 CELLS"
+        },
+        {
+          "kind": "count",
+          "selector": "#grid line",
+          "expected": 13
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#rows",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 CELLS"
+        },
+        {
+          "kind": "count",
+          "selector": "#grid line",
+          "expected": 10
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
