@@ -1,0 +1,1111 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "repo": "brajesh31-dev/classroom-of-the-elite-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "6901812fc04c0521f7e64202508899842168ecd8aada3145ca40288a9e04ee72",
+  "umbrellaBaseName": "classroom-of-the-elite-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "club-fair-budget",
+      "reasons": [
+        "CSS references excluded fan artwork assets/club-fair-budget.webp; JS hardcodes named franchise characters. Entire original component stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "club-fair-budget/club-fair-budget.js": "259a31d56787fe52234f663ae32ddb892c42575821cdd0ae78edeff14718e544",
+        "club-fair-budget/club-fair-budget.css": "b831d9c4915a96cacbd804afc287215b4d361f48eea3b7f59352c4316c11e0e6"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "brass-grid",
+      "baseName": "classroomelite-brass-grid",
+      "description": "Create a decorative line design by adjusting horizontal and vertical grid density.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "grid",
+          "element": "svg",
+          "viewbox": "0 0 240 180",
+          "aria-label": "Decorative brass grid"
+        },
+        {
+          "id": "cols",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "2",
+          "max": "8"
+        },
+        {
+          "id": "rows",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "2",
+          "max": "8"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "brass-grid/brass-grid.js": "1f7edfa8092fcdf8972be2716717491977955d9df5002683b43a75ffd07d0687",
+        "brass-grid/brass-grid.css": "2f71759eef38798b316b264b34ba9fd3962aa98c5068f037de378f673d715921"
+      }
+    },
+    {
+      "slug": "brochure-columns",
+      "baseName": "classroomelite-brochure-columns",
+      "description": "Adjust a mock club brochure column count and gutter; visualize actual CSS print layout.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "brochure",
+          "element": "div"
+        },
+        {
+          "id": "cols",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "id": "gap",
+          "element": "input",
+          "type": "range",
+          "value": "12",
+          "min": "4",
+          "max": "30"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "brochure-columns/brochure-columns.js": "0d7c2f2046a15b3ab15bb9e2f9b2d56d0e1f8851f9c0d6f4d42a02ab2ca02408",
+        "brochure-columns/brochure-columns.css": "0521b4466a332beef5e8a54c9c44a587815e0f6b1d16017e8a3df62c2f121272"
+      }
+    },
+    {
+      "slug": "catalog-index",
+      "baseName": "classroomelite-catalog-index",
+      "description": "Search sample books by title or author and sort by catalog code.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "catalog",
+          "element": "div"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "Title"
+            },
+            {
+              "value": "Code"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "catalog-index/catalog-index.js": "c54d003e8c78a1b895bc9ef036ef4e14f4590a6d6de1ca6de5d5a5f2f9120d54",
+        "catalog-index/catalog-index.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7"
+      }
+    },
+    {
+      "slug": "club-emblem",
+      "baseName": "classroomelite-club-emblem",
+      "description": "Design an abstract fictional club badge by choosing geometry, accent and initials; no official logos.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "badge",
+          "element": "svg",
+          "viewbox": "0 0 220 200",
+          "aria-label": "Decorative custom club badge"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Circle"
+            },
+            {
+              "value": "Diamond"
+            },
+            {
+              "value": "Square"
+            }
+          ]
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#812d48"
+        },
+        {
+          "id": "initials",
+          "element": "input",
+          "value": "LC",
+          "maxlength": "3"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "club-emblem/club-emblem.js": "cdc3df10af447dba3bc906a8879058e8e28d38a145bff87f1212418c06263ac1",
+        "club-emblem/club-emblem.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7"
+      }
+    },
+    {
+      "slug": "equal-share",
+      "baseName": "classroomelite-equal-share",
+      "description": "Divide invented club points equally among project groups and show whole-point remainder.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shares",
+          "element": "div"
+        },
+        {
+          "id": "remain",
+          "element": "p"
+        },
+        {
+          "id": "points",
+          "element": "input",
+          "type": "range",
+          "value": "47",
+          "min": "0",
+          "max": "120"
+        },
+        {
+          "id": "groups",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "2",
+          "max": "8"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "equal-share/equal-share.js": "06d4a229c4c997cd7595d71511917f6d41ce171b1f6ecdd2f30fa0b21804ede4",
+        "equal-share/equal-share.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7"
+      }
+    },
+    {
+      "slug": "estimate-compare",
+      "baseName": "classroomelite-estimate-compare",
+      "description": "Compare two fictional event estimates by category and calculate their points difference.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bars",
+          "element": "div"
+        },
+        {
+          "id": "difference",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "range",
+          "value": "70",
+          "min": "0",
+          "max": "150"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "range",
+          "value": "85",
+          "min": "0",
+          "max": "150"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "estimate-compare/estimate-compare.js": "8e1face12d82620db74038fa137260875137be7a25c8e262b413c79c762c369d",
+        "estimate-compare/estimate-compare.css": "2f71759eef38798b316b264b34ba9fd3962aa98c5068f037de378f673d715921"
+      }
+    },
+    {
+      "slug": "event-reminder-notes",
+      "baseName": "classroomelite-event-reminder-notes",
+      "description": "Add local sample event notes with due dates, show chronological order and remove notes; no external alerts.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notes",
+          "element": "div"
+        },
+        {
+          "id": "note",
+          "element": "input",
+          "value": "Print program",
+          "maxlength": "60"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-06-20"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "event-reminder-notes/event-reminder-notes.js": "82ee4b6ce0e816c735a3172e2787fa9f0748a14ddd337ae68c14c44080dd81d4",
+        "event-reminder-notes/event-reminder-notes.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7"
+      }
+    },
+    {
+      "slug": "exhibit-labels",
+      "baseName": "classroomelite-exhibit-labels",
+      "description": "Create local fictional exhibit labels with category and text, then export the list as JSON.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "labels",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Paper designs",
+          "maxlength": "40"
+        },
+        {
+          "id": "category",
+          "element": "select",
+          "options": [
+            {
+              "value": "Art"
+            },
+            {
+              "value": "Books"
+            },
+            {
+              "value": "Music"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "exhibit-labels/exhibit-labels.js": "e10e5e855623145f8e166bdaa07521fb1a7d17f72dd63743735c36cfdd6d3f83",
+        "exhibit-labels/exhibit-labels.css": "2f71759eef38798b316b264b34ba9fd3962aa98c5068f037de378f673d715921"
+      }
+    },
+    {
+      "slug": "expense-slips",
+      "baseName": "classroomelite-expense-slips",
+      "description": "Enter fictional expense line items and calculate their total, with removal.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "slips",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "input",
+          "value": "Paper",
+          "maxlength": "40"
+        },
+        {
+          "id": "points",
+          "element": "input",
+          "type": "number",
+          "value": "12",
+          "min": "1",
+          "max": "200"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "expense-slips/expense-slips.js": "ed7ee3092cfb9d4d759913cf0d566f94be093c355f111b9d094fed48d2e8ef5a",
+        "expense-slips/expense-slips.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7"
+      }
+    },
+    {
+      "slug": "index-dividers",
+      "baseName": "classroomelite-index-dividers",
+      "description": "Arrange fictional index divider names in a custom ordered list using accessible up/down buttons.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "dividers",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "index-dividers/index-dividers.js": "9cfead85cc7a4e43d6e485a7d9bb368d607f72695f4b3c25798b7bbe503d6ad3",
+        "index-dividers/index-dividers.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7"
+      }
+    },
+    {
+      "slug": "lecture-markers",
+      "baseName": "classroomelite-lecture-markers",
+      "description": "Tag sample lecture notes by topic and toggle completed markers.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notes",
+          "element": "div"
+        },
+        {
+          "id": "note",
+          "element": "input",
+          "value": "Paper composition",
+          "maxlength": "60"
+        },
+        {
+          "id": "topic",
+          "element": "select",
+          "options": [
+            {
+              "value": "Art"
+            },
+            {
+              "value": "Literature"
+            },
+            {
+              "value": "Math"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "view",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Art"
+            },
+            {
+              "value": "Literature"
+            },
+            {
+              "value": "Math"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lecture-markers/lecture-markers.js": "d3fa81fbbce4dc3863fc42cd6f44da933fe7b875375db9d2fe26f0f299f9c71f",
+        "lecture-markers/lecture-markers.css": "94b1b63b62bc9b4621d5f9cf890429ad2b6766140166c7f7c9e1fe11377cc386"
+      }
+    },
+    {
+      "slug": "maroon-swatches",
+      "baseName": "classroomelite-maroon-swatches",
+      "description": "Compare two decorative ink swatches and adjust their relative split proportion.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "swatch",
+          "element": "div"
+        },
+        {
+          "id": "ratio",
+          "element": "p"
+        },
+        {
+          "id": "left",
+          "element": "input",
+          "type": "color",
+          "value": "#812d48"
+        },
+        {
+          "id": "right",
+          "element": "input",
+          "type": "color",
+          "value": "#f6edda"
+        },
+        {
+          "id": "split",
+          "element": "input",
+          "type": "range",
+          "value": "50",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "maroon-swatches/maroon-swatches.js": "b0be22c9c90f25aeae2970ac02304b2883f5497dc479ec965d133042dcb0775d",
+        "maroon-swatches/maroon-swatches.css": "34bad5e3de0dd8a18c091d968dd53aeceec39ff2d97121d375b793a23755334d"
+      }
+    },
+    {
+      "slug": "paper-pairs",
+      "baseName": "classroomelite-paper-pairs",
+      "description": "Match four decorative pattern pairs in a small keyboard-operable memory puzzle.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "pairs",
+          "element": "div"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-pairs/paper-pairs.js": "2b2767da8fb31b166cbf68306b2867205592be58ac434f74a2b015936fc457b5",
+        "paper-pairs/paper-pairs.css": "dad080d63d280eeee2625326922a137c1a832712aec1f84f30b9bf3e71af6111"
+      }
+    },
+    {
+      "slug": "poster-scale",
+      "baseName": "classroomelite-poster-scale",
+      "description": "Resize an abstract rectangular poster while preserving its chosen aspect ratio and calculate dimensions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "div"
+        },
+        {
+          "id": "dims",
+          "element": "p"
+        },
+        {
+          "id": "ratio",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "1.5"
+            },
+            {
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "60",
+          "min": "20",
+          "max": "100"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "poster-scale/poster-scale.js": "ceda37b023c880839a701181e719bb691bfb3057fdd182087259fb3de1ef5fed",
+        "poster-scale/poster-scale.css": "dd4e5a5522a708f61f7dcf26a62b3637b99453bf0272670a2ddb70493419404d"
+      }
+    },
+    {
+      "slug": "print-quantity",
+      "baseName": "classroomelite-print-quantity",
+      "description": "Calculate the sheets needed to print fictional programs, with single or double-sided layout.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sheets",
+          "element": "p"
+        },
+        {
+          "id": "stack",
+          "element": "div"
+        },
+        {
+          "id": "pages",
+          "element": "input",
+          "type": "number",
+          "value": "5",
+          "min": "1",
+          "max": "40"
+        },
+        {
+          "id": "copies",
+          "element": "input",
+          "type": "number",
+          "value": "20",
+          "min": "1",
+          "max": "200"
+        },
+        {
+          "id": "duplex",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "print-quantity/print-quantity.js": "02e87c4b824d2ca12e47186e4d82a020a12b943b27f4ec7b2871d47a351bae30",
+        "print-quantity/print-quantity.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7"
+      }
+    },
+    {
+      "slug": "program-fold",
+      "baseName": "classroomelite-program-fold",
+      "description": "Preview decorative folding guides for a sample club-program print, comparing two or three panels.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "fold",
+          "element": "svg",
+          "viewbox": "0 0 240 180",
+          "aria-label": "Decorative program folding guides"
+        },
+        {
+          "id": "panels",
+          "element": "select",
+          "options": [
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "shade",
+          "element": "select",
+          "options": [
+            {
+              "value": "#fff9eb"
+            },
+            {
+              "value": "#dfc3bc"
+            },
+            {
+              "value": "#ead8a7"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "program-fold/program-fold.js": "b8c39b55e6edabeb8adb3b4f6895abb93402abd1d4b6b95b955ea99c869bdc9c",
+        "program-fold/program-fold.css": "2f71759eef38798b316b264b34ba9fd3962aa98c5068f037de378f673d715921"
+      }
+    },
+    {
+      "slug": "proofread-counter",
+      "baseName": "classroomelite-proofread-counter",
+      "description": "Calculate live sample text words, characters and lines, with reset.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "metrics",
+          "element": "div"
+        },
+        {
+          "id": "preview",
+          "element": "p"
+        },
+        {
+          "id": "text",
+          "element": "textarea",
+          "maxlength": "500",
+          "value": "A quiet classroom."
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "proofread-counter/proofread-counter.js": "83896dc4807c0c0f6879925eda9fb3e85c84b6816d91f2a7e6ee38d462f6eb7e",
+        "proofread-counter/proofread-counter.css": "d927b497bd73f2f94cb93860e4fc338315735c23c49dd0385f77c4ecfc7bc069"
+      }
+    },
+    {
+      "slug": "room-seats",
+      "baseName": "classroomelite-room-seats",
+      "description": "Mark fictional shared study-room seats as open or occupied without recording names.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "seats",
+          "element": "div"
+        },
+        {
+          "id": "rows",
+          "element": "select",
+          "options": [
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "4"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "room-seats/room-seats.js": "dc29a325faa6a1890f47335511b49c9e9fe7334ddb5efd5129975fdc1797042d",
+        "room-seats/room-seats.css": "167c483e73a3b0c1ac1d3a512d85fe5bfe0638a52bf8424017796dd2cfb6582e"
+      }
+    },
+    {
+      "slug": "stationery-order",
+      "baseName": "classroomelite-stationery-order",
+      "description": "Set sample order quantities for three stationery items and compute an invented points subtotal.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "order",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "number",
+          "value": "2",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "number",
+          "value": "3",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "stationery-order/stationery-order.js": "a65653f4fccaffd56383919baabcbda4b80a98640963ff1e62e2f16daafa5aa6",
+        "stationery-order/stationery-order.css": "94b1b63b62bc9b4621d5f9cf890429ad2b6766140166c7f7c9e1fe11377cc386"
+      }
+    },
+    {
+      "slug": "study-slot-picker",
+      "baseName": "classroomelite-study-slot-picker",
+      "description": "Select optional fictional study slots, detect overlaps with existing sample session and summarize valid selections.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "slots",
+          "element": "div"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "study-slot-picker/study-slot-picker.js": "a063ecf967bcda78482af536dd073791db3c73ae9562086ba42815ee91da51a1",
+        "study-slot-picker/study-slot-picker.css": "2f71759eef38798b316b264b34ba9fd3962aa98c5068f037de378f673d715921"
+      }
+    },
+    {
+      "slug": "supply-kits",
+      "baseName": "classroomelite-supply-kits",
+      "description": "Calculate mock shared craft-kit supplies from group count and per-kit quantities.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "kits",
+          "element": "div"
+        },
+        {
+          "id": "kitsCount",
+          "element": "input",
+          "type": "range",
+          "value": "5",
+          "min": "1",
+          "max": "20"
+        },
+        {
+          "id": "paper",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "10"
+        },
+        {
+          "id": "cards",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "1",
+          "max": "10"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "supply-kits/supply-kits.js": "cf91823caf3b55a82e40f70584487511e9ad6e3d419d2b7d53fd4f6e717626d1",
+        "supply-kits/supply-kits.css": "94b1b63b62bc9b4621d5f9cf890429ad2b6766140166c7f7c9e1fe11377cc386"
+      }
+    },
+    {
+      "slug": "ticket-reconcile",
+      "baseName": "classroomelite-ticket-reconcile",
+      "description": "Reconcile a sample club fair ticket inventory: issued, returned and remaining counts.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "counts",
+          "element": "div"
+        },
+        {
+          "id": "stock",
+          "element": "input",
+          "type": "number",
+          "value": "100",
+          "min": "1",
+          "max": "300"
+        },
+        {
+          "id": "issued",
+          "element": "input",
+          "type": "number",
+          "value": "35",
+          "min": "0",
+          "max": "300"
+        },
+        {
+          "id": "returned",
+          "element": "input",
+          "type": "number",
+          "value": "5",
+          "min": "0",
+          "max": "300"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ticket-reconcile/ticket-reconcile.js": "655875fd02a302f6d3f4aeae6f032c50426c5cc4db6904b43164de10b53e6004",
+        "ticket-reconcile/ticket-reconcile.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7"
+      }
+    },
+    {
+      "slug": "timetable-overlap",
+      "baseName": "classroomelite-timetable-overlap",
+      "description": "Compare two sample classroom timetable windows and display occupied overlap.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "timeline",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "time",
+          "value": "13:00"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "time",
+          "value": "14:00"
+        },
+        {
+          "id": "c",
+          "element": "input",
+          "type": "time",
+          "value": "13:45"
+        },
+        {
+          "id": "d",
+          "element": "input",
+          "type": "time",
+          "value": "15:00"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "timetable-overlap/timetable-overlap.js": "532f58537c9f495429a289d2c35090c1b19a6ccf287d61df1f60e39343dee85a",
+        "timetable-overlap/timetable-overlap.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7"
+      }
+    },
+    {
+      "slug": "vocabulary-flips",
+      "baseName": "classroomelite-vocabulary-flips",
+      "description": "Review fictional stationery vocabulary, flip a card to reveal a definition and mark learned terms.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "card",
+          "element": "div"
+        },
+        {
+          "id": "flip",
+          "element": "button"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "learn",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "vocabulary-flips/vocabulary-flips.js": "a1050c7eef61acaa566f2f5cd6874b572bcbb912ff96df4807ae86e699d296ee",
+        "vocabulary-flips/vocabulary-flips.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Generated docs cover only neutral fictional academic content. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
