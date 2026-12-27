@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "component": "estimate-compare",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "estimate-compare.js",
+    "style": "estimate-compare.css",
+    "art": "assets/estimate-compare.webp",
+    "sha256": {
+      "index.html": "58a9e4dc6f4b349da64f983cc875144c19a365e1e435ce078623a176f5dda9b5",
+      "estimate-compare.js": "8e1face12d82620db74038fa137260875137be7a25c8e262b413c79c762c369d",
+      "estimate-compare.css": "2f71759eef38798b316b264b34ba9fd3962aa98c5068f037de378f673d715921",
+      "assets/estimate-compare.webp": "a99e10e1b5fdd0d1b2f5896bf7187c8c89306e758961b0311fd9745d5fbdeb79"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-estimate-compare",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "behavior": "input: 0–150, default 70",
+      "markupAttributes": {
+        "id": "a",
+        "type": "range",
+        "min": "0",
+        "max": "150",
+        "value": "70"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "behavior": "input: 0–150, default 85",
+      "markupAttributes": {
+        "id": "b",
+        "type": "range",
+        "min": "0",
+        "max": "150",
+        "value": "85"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#bars",
+      "domType": "HTMLDivElement",
+      "state": "two cards with progress",
+      "markupAttributes": {
+        "id": "bars",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#difference",
+      "domType": "HTMLParagraphElement",
+      "state": "absolute point difference",
+      "markupAttributes": {
+        "id": "difference",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "lower estimate or EQUAL",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Two independent ranges update two native progress indicators capped at 150 and calculate absolute difference. Summary is EQUAL, A LOWER or B LOWER.",
+  "edgeCases": "No real price estimate, procurement, currency or recommendation. Equal values are explicitly handled; not a comparison across multiple hidden categories."
+}
