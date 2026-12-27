@@ -1,0 +1,70 @@
+{
+  "component": "poster-scale",
+  "baseline": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "package": "@brajesh31-dev/classroomelite-poster-scale",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "ratio": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "1",
+          "label": "Square"
+        },
+        {
+          "value": "1.5",
+          "label": "3:2"
+        },
+        {
+          "value": "2",
+          "label": "2:1"
+        }
+      ]
+    },
+    "width": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "20",
+        "max": "100",
+        "value": "60"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "poster": {
+      "tag": "div",
+      "attributes": {
+        "class": "poster"
+      }
+    },
+    "dims": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "ratio": "input: choose width/height ratio",
+    "width": "input: select relative percentage width"
+  },
+  "runtime": "poster-scale.js",
+  "illustration": "assets/poster-scale.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
