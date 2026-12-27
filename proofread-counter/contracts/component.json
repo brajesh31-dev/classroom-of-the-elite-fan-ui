@@ -1,0 +1,53 @@
+{
+  "component": "proofread-counter",
+  "baseline": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "package": "@brajesh31-dev/classroomelite-proofread-counter",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "text": {
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "500"
+      }
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "metrics": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "preview": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "text": "input: mirror text and count",
+    "reset": "click: restore original sample"
+  },
+  "runtime": "proofread-counter.js",
+  "illustration": "assets/proofread-counter.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
