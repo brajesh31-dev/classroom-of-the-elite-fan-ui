@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "component": "timetable-overlap",
+  "scenario": "Source-specific Timetable Overlap native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "15 min overlap"
+    },
+    {
+      "kind": "count",
+      "selector": "#timeline .bar",
+      "expected": 2
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "14:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0 min overlap"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#c",
+        "value": "13:30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "30 min overlap"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#d",
+        "value": "13:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Check times"
+        },
+        {
+          "kind": "count",
+          "selector": "#timeline .bar",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#d",
+        "value": "15:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "30 min overlap"
+        }
+      ]
+    }
+  ]
+}
