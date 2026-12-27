@@ -1,0 +1,9 @@
+# Rights and provenance notice
+
+This is an independent, unofficial fan-inspired academic folio, not endorsed, affiliated with or sponsored by the anime's rights holders. The title and source-gallery context identify the inspiration only. All underlying anime, character, trademark and related intellectual-property rights remain with their respective owners.
+
+The repository contains original functional HTML, CSS and JavaScript source and existing generated fan-inspired WebP illustrations. The MIT license applies only to original software where the author has rights to grant it. It does not transfer ownership of franchise characters, officially protected visual material or fan-inspired illustrations. The 26 existing source illustrations and all complete demo pages are excluded from the proposed separate code-only distribution, including generated replacements, encoded images, and copied assets.
+
+Club Fair Budget is explicitly held source-only, not just its portrait atlas: CSS refers to the atlas and JavaScript contains character names. Do not strip the image from an otherwise coupled module and call that an exact code-only artifact. Reuse the eligible generic arithmetic and layout code only within its documented boundary and supply independently authorized markup and imagery; no official logo, copied frame, manga panel, protected music or embedded audio is included in the proposed distribution.
+
+Before any release, inspect every file and its exact contents, including descriptive metadata and type-only declarations if created. Keep this notice and the MIT attribution with qualifying original code. Source gallery hosting and package distribution are different decisions. For suspected rights issues, see [Security](SECURITY.md) and [Support](SUPPORT.md); contact the maintainer without sharing infringing material publicly.
