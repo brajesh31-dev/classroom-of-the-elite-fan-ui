@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "component": "equal-share",
+  "scenario": "Whole fictional points are distributed as floor(points/groups) for each project and remainder points%groups. The card list has one entry per group.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "11 EACH"
+    },
+    {
+      "kind": "text",
+      "selector": "#remain",
+      "expected": "3 points unallocated"
+    },
+    {
+      "kind": "count",
+      "selector": "#shares .card",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#points",
+        "value": "53"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "13 EACH"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#groups",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 EACH"
+        },
+        {
+          "kind": "text",
+          "selector": "#remain",
+          "expected": "3 points unallocated"
+        },
+        {
+          "kind": "count",
+          "selector": "#shares .card",
+          "expected": 5
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#points",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 EACH"
+        },
+        {
+          "kind": "text",
+          "selector": "#remain",
+          "expected": "0 points unallocated"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
