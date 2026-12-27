@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "component": "vocabulary-flips",
+  "scenario": "Source-specific Vocabulary Flips native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#card",
+      "expected": "Folio"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 LEARNED"
+    },
+    {
+      "kind": "attribute",
+      "selector": "#flip",
+      "name": "aria-pressed",
+      "expected": "false"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#flip"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#card",
+          "expected": "A sheet folded once"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#flip",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#learn"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 LEARNED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#learn"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 LEARNED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#card",
+          "expected": "Imprint"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#flip",
+          "name": "aria-pressed",
+          "expected": "false"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#learn"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/4 LEARNED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 LEARNED"
+        },
+        {
+          "kind": "text",
+          "selector": "#card",
+          "expected": "Folio"
+        }
+      ]
+    }
+  ]
+}
