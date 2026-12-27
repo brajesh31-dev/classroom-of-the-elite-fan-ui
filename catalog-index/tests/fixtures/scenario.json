@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "component": "catalog-index",
+  "scenario": "Filters four fixed title/author/code tuples by case-insensitive substring of their joined fields, then sorts by title or code using localeCompare. Each match becomes one card.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 BOOKS"
+    },
+    {
+      "kind": "count",
+      "selector": "#catalog .card",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "Mori"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 BOOKS"
+        },
+        {
+          "kind": "count",
+          "selector": "#catalog .card",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "Code"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#catalog .card:first-child",
+          "expected": "Campus Poetry · Mori · A09"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "B03"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 BOOKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "zzzz"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 BOOKS"
+        },
+        {
+          "kind": "count",
+          "selector": "#catalog .card",
+          "expected": 0
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
