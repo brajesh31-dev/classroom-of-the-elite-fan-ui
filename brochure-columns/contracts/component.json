@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "brochure-columns",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "brochure-columns.js",
+    "style": "brochure-columns.css",
+    "art": "assets/brochure-columns.webp",
+    "sha256": {
+      "index.html": "aaa22e01ecba73f24eb38d1b31cd439d53ef52e9a41b14520b2fa849d73ff36e",
+      "brochure-columns.js": "0d7c2f2046a15b3ab15bb9e2f9b2d56d0e1f8851f9c0d6f4d42a02ab2ca02408",
+      "brochure-columns.css": "0521b4466a332beef5e8a54c9c44a587815e0f6b1d16017e8a3df62c2f121272",
+      "assets/brochure-columns.webp": "c52b0ad269ba18ca1e5656b8d4eae42e841ad6edeff08db7c1de260affb491ac"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-brochure-columns",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#cols",
+      "domType": "HTMLSelectElement",
+      "behavior": "input: 1/2/3 columns",
+      "markupAttributes": {
+        "id": "cols"
+      }
+    },
+    {
+      "selector": "#gap",
+      "domType": "HTMLInputElement",
+      "behavior": "input: 4–30 px gutter, default 12",
+      "markupAttributes": {
+        "id": "gap",
+        "type": "range",
+        "min": "4",
+        "max": "30",
+        "value": "12"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#brochure",
+      "domType": "HTMLDivElement",
+      "state": "inline columnCount and columnGap",
+      "markupAttributes": {
+        "id": "brochure",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "column/gutter text",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native select and range input update the mock brochure inline CSS columnCount and columnGap on every input, including initialization. Existing paragraph text is not changed.",
+  "edgeCases": "One column still stores a gutter value even when no inter-column gap is visible. Actual CSS reflow is width-dependent; not a print pagination engine."
+}
