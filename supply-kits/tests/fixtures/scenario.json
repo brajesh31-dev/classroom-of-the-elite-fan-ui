@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "component": "supply-kits",
+  "scenario": "Source-specific Supply Kits native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "25 TOTAL ITEMS"
+    },
+    {
+      "kind": "text",
+      "selector": "#kits .card:first-child",
+      "expected": "15 sheets"
+    },
+    {
+      "kind": "text",
+      "selector": "#kits .card:last-child",
+      "expected": "10 cards"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#kitsCount",
+        "value": "10"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "50 TOTAL ITEMS"
+        },
+        {
+          "kind": "text",
+          "selector": "#kits .card:first-child",
+          "expected": "30 sheets"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#paper",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "70 TOTAL ITEMS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#cards",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "80 TOTAL ITEMS"
+        },
+        {
+          "kind": "text",
+          "selector": "#kits .card:last-child",
+          "expected": "30 cards"
+        }
+      ]
+    }
+  ]
+}
