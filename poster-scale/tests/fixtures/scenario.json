@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "component": "poster-scale",
+  "scenario": "Source-specific Poster Scale native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#dims",
+      "expected": "60 \u00d7 60.0 units"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#ratio",
+        "value": "1.5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#dims",
+          "expected": "60 \u00d7 40.0 units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "75"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#dims",
+          "expected": "75 \u00d7 50.0 units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#ratio",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#dims",
+          "expected": "75 \u00d7 37.5 units"
+        }
+      ]
+    }
+  ]
+}
