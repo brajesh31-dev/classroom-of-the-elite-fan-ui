@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "component": "brass-grid",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "brass-grid.js",
+    "style": "brass-grid.css",
+    "art": "assets/brass-grid.webp",
+    "sha256": {
+      "index.html": "4341287a079ba9dc468ee5a7c02af62be7dbf4b84230a97de238f0d3434047ac",
+      "brass-grid.js": "1f7edfa8092fcdf8972be2716717491977955d9df5002683b43a75ffd07d0687",
+      "brass-grid.css": "2f71759eef38798b316b264b34ba9fd3962aa98c5068f037de378f673d715921",
+      "assets/brass-grid.webp": "c8a70857fceceaba1ffb6beceb89e2fff1fb8f52f0169b0034523050cf2547bf"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-brass-grid",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#cols",
+      "domType": "HTMLInputElement",
+      "behavior": "input: columns 2–8, default 4",
+      "markupAttributes": {
+        "id": "cols",
+        "type": "range",
+        "min": "2",
+        "max": "8",
+        "value": "4"
+      }
+    },
+    {
+      "selector": "#rows",
+      "domType": "HTMLInputElement",
+      "behavior": "input: rows 2–8, default 3",
+      "markupAttributes": {
+        "id": "rows",
+        "type": "range",
+        "min": "2",
+        "max": "8",
+        "value": "3"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#grid",
+      "domType": "SVGSVGElement",
+      "state": "SVG rectangle and grid lines",
+      "markupAttributes": {
+        "id": "grid",
+        "viewbox": "0 0 240 180",
+        "aria-label": "Decorative brass grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "product in CELLS",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Each range provides an integer grid density; draw replaces the SVG with a 240 × 180 backing rectangle plus columns+1 vertical and rows+1 horizontal lines. The summary is the product, not the number of SVG lines.",
+  "edgeCases": "Both endpoints are inclusive. The native range prevents zero; injected unmatched values are outside the contract. No export or stored design."
+}
