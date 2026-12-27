@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "component": "club-fair-budget",
+  "scenario": "Four fixed project allocations start at zero, with individual caps 40/50/40/50 and shared cap 120 fictional points. A successful adjustment snapshots allocations and appends a receipt; rejected changes leave history intact. Undo pops both snapshot and receipt. Reset empties all state.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 / 120 ALLOCATED · 120 LEFT"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    },
+    {
+      "kind": "count",
+      "selector": "#clubs article",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Add points to Library"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 / 120 ALLOCATED · 110 LEFT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#amount",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 / 120 ALLOCATED · 110 LEFT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Add points to Library"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "40 / 120 ALLOCATED · 80 LEFT"
+        },
+        {
+          "kind": "count",
+          "selector": "#receipts .card",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Add points to Library"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Cannot allocate above project cap or shared budget"
+        },
+        {
+          "kind": "count",
+          "selector": "#receipts .card",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 / 120 ALLOCATED · 110 LEFT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 / 120 ALLOCATED · 120 LEFT"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
