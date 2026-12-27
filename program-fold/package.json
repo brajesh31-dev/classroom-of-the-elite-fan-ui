@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/classroomelite-program-fold",
   "version": "0.1.0",
+  "private": true,
   "description": "Preview decorative folding guides for a sample club-program print, comparing two or three panels.",
   "license": "MIT",
   "files": [
