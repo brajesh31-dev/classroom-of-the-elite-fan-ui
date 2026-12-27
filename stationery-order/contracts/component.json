@@ -1,0 +1,71 @@
+{
+  "component": "stationery-order",
+  "baseline": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "package": "@brajesh31-dev/classroomelite-stationery-order",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "a": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "20",
+        "value": "2"
+      }
+    },
+    "b": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "20",
+        "value": "3"
+      }
+    },
+    "c": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "20",
+        "value": "4"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "order": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "total": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "a": "input: notebook count0\u201320",
+    "b": "input: pencil count0\u201320",
+    "c": "input: card count0\u201320"
+  },
+  "runtime": "stationery-order.js",
+  "illustration": "assets/stationery-order.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
