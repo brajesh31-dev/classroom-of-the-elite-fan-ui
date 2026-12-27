@@ -1,0 +1,23 @@
+name: Accessibility or keyboard issue
+description: Identify an actual interaction barrier.
+title: "[Accessibility]: "
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Chapter and commit
+    validations:
+      required: true
+  - type: textarea
+    id: barrier
+    attributes:
+      label: Keyboard, focus or announcement barrier
+      description: Describe focus path, expected and actual state, assistive technology if used.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Browser, viewport, zoom and motion setting
+    validations:
+      required: true
