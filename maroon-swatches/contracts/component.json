@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "component": "maroon-swatches",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "maroon-swatches.js",
+    "style": "maroon-swatches.css",
+    "art": "assets/maroon-swatches.webp",
+    "sha256": {
+      "index.html": "9a16dafb94a63666ec356ba3c3ebd9d5c6332f06b4cb167c846b2210c557d71e",
+      "maroon-swatches.js": "b0be22c9c90f25aeae2970ac02304b2883f5497dc479ec965d133042dcb0775d",
+      "maroon-swatches.css": "34bad5e3de0dd8a18c091d968dd53aeceec39ff2d97121d375b793a23755334d",
+      "assets/maroon-swatches.webp": "fa81cb01f64c9c7c6a4150589af1947a7aad8f34450d4042ede386227a5614c2"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-maroon-swatches",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#left",
+      "domType": "HTMLInputElement",
+      "behavior": "input: native color #812d48",
+      "markupAttributes": {
+        "id": "left",
+        "type": "color",
+        "value": "#812d48"
+      }
+    },
+    {
+      "selector": "#right",
+      "domType": "HTMLInputElement",
+      "behavior": "input: native color #f6edda",
+      "markupAttributes": {
+        "id": "right",
+        "type": "color",
+        "value": "#f6edda"
+      }
+    },
+    {
+      "selector": "#split",
+      "domType": "HTMLInputElement",
+      "behavior": "input: 0–100 default 50",
+      "markupAttributes": {
+        "id": "split",
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "value": "50"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#swatch",
+      "domType": "HTMLDivElement",
+      "state": "inline CSS hard-stop gradient",
+      "markupAttributes": {
+        "id": "swatch",
+        "class": "swatch"
+      }
+    },
+    {
+      "selector": "#ratio",
+      "domType": "HTMLParagraphElement",
+      "state": "complementary shares",
+      "markupAttributes": {
+        "id": "ratio",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "uppercase color hex values",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Two native color values and one 0–100 split drive a hard-stop linear-gradient with left share from zero to split and right from split to 100. Ratio reports complementary percentages; summary uppercases both hex strings.",
+  "edgeCases": "At either endpoint one color occupies the whole sample. Equal colors make the division invisible though ratio remains exact. Not a blending, contrast certification or physical ink system."
+}
