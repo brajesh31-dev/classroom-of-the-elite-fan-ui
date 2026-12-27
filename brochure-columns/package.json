@@ -1,6 +1,7 @@
 {
   "name": "@brajesh31-dev/classroomelite-brochure-columns",
   "version": "0.1.0",
+  "private": true,
   "description": "Adjust a mock club brochure column count and gutter; visualize actual CSS print layout.",
   "license": "MIT",
   "files": [
