@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "component": "equal-share",
+  "baselineCommit": "b5ed5fabfa631bb71c9bcb4c3c75b7c7842cf6fc",
+  "source": {
+    "entry": "index.html",
+    "script": "equal-share.js",
+    "style": "equal-share.css",
+    "art": "assets/equal-share.webp",
+    "sha256": {
+      "index.html": "78482e1c530d78301c0a3c6975b81a689199b57bb59b0b61f5e53220bb57710f",
+      "equal-share.js": "06d4a229c4c997cd7595d71511917f6d41ce171b1f6ecdd2f30fa0b21804ede4",
+      "equal-share.css": "7a34d459f3bb9ee9787e6a241ed882acddd8c6ccc2eaed19f2557ad83f0648b7",
+      "assets/equal-share.webp": "f6b79c0c1b5557b8fc6e2ffa0938ea70fef5384ed2b2e1171f1303041ef594e5"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/classroomelite-equal-share",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#points",
+      "domType": "HTMLInputElement",
+      "behavior": "input: 0–120, default 47",
+      "markupAttributes": {
+        "id": "points",
+        "type": "range",
+        "min": "0",
+        "max": "120",
+        "value": "47"
+      }
+    },
+    {
+      "selector": "#groups",
+      "domType": "HTMLInputElement",
+      "behavior": "input: 2–8, default 4",
+      "markupAttributes": {
+        "id": "groups",
+        "type": "range",
+        "min": "2",
+        "max": "8",
+        "value": "4"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#shares",
+      "domType": "HTMLDivElement",
+      "state": "project cards",
+      "markupAttributes": {
+        "id": "shares",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#remain",
+      "domType": "HTMLParagraphElement",
+      "state": "unallocated remainder",
+      "markupAttributes": {
+        "id": "remain",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "whole quotient",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Whole fictional points are distributed as floor(points/groups) for each project and remainder points%groups. The card list has one entry per group.",
+  "edgeCases": "Zero points is valid, and 2–8 groups avoid division by zero within native range. No group assignment or real allocation is made."
+}
