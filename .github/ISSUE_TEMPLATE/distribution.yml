@@ -1,0 +1,25 @@
+name: Code-only distribution problem
+description: Report an exact verified candidate or installed archive issue.
+title: "[Distribution]: "
+body:
+  - type: input
+    id: identity
+    attributes:
+      label: Scope, name, version and digest
+      description: State whether local archive, GitHub package or separately verified registry artifact.
+    validations:
+      required: true
+  - type: textarea
+    id: paths
+    attributes:
+      label: Actual installed paths and observed problem
+      description: Include consumer markup context, export path, runtime/style response and expected behavior.
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Privacy and provenance
+      options:
+        - label: I did not attach artwork, protected material, tokens or student records.
+          required: true
